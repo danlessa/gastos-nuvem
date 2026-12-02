@@ -1,4 +1,4 @@
-{"updated_at": "2026-11-30T22:42:53+00:00", "first": "2026-08-16", "last": "2026-11-30", "covered_from": "2026-07-03", "rows": [
+{"updated_at": "2026-12-02T07:02:43+00:00", "first": "2026-08-16", "last": "2026-12-02", "covered_from": "2026-07-03", "rows": [
 ["2026-08-16", "cloudflare", "R2 armazenamento", "fabdem", 0.03242, "USD"],
 ["2026-08-17", "cloudflare", "R2 armazenamento", "fabdem", 0.045605, "USD"],
 ["2026-08-18", "cloudflare", "R2 armazenamento", "fabdem", 0.045605, "USD"],
@@ -188,5 +188,11 @@
 ["2026-11-29", "cloudflare", "R2 armazenamento", "telhas", 0.015652, "USD"],
 ["2026-11-30", "cloudflare", "R2 armazenamento", "fabdem", 0.350328, "USD"],
 ["2026-11-30", "cloudflare", "R2 armazenamento", "mtpi-fabdem", 0.092672, "USD"],
-["2026-11-30", "cloudflare", "R2 armazenamento", "telhas", 0.015655, "USD"]
+["2026-11-30", "cloudflare", "R2 armazenamento", "telhas", 0.015655, "USD"],
+["2026-12-01", "cloudflare", "R2 armazenamento", "fabdem", 0.224455, "USD"],
+["2026-12-01", "cloudflare", "R2 armazenamento", "mtpi-fabdem", 0.059375, "USD"],
+["2026-12-01", "cloudflare", "R2 armazenamento", "telhas", 0.01003, "USD"],
+["2026-12-02", "cloudflare", "R2 armazenamento", "fabdem", 0.339028, "USD"],
+["2026-12-02", "cloudflare", "R2 armazenamento", "mtpi-fabdem", 0.089683, "USD"],
+["2026-12-02", "cloudflare", "R2 armazenamento", "telhas", 0.01515, "USD"]
 ]}
