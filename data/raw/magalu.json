@@ -1,4 +1,4 @@
-{"updated_at": "2026-12-22T16:57:24+00:00", "covered_from": "2026-06-01", "first": "2026-09-11", "last": "2026-12-22", "rows": [
+{"updated_at": "2026-12-23T16:44:07+00:00", "covered_from": "2026-06-01", "first": "2026-09-11", "last": "2026-12-23", "rows": [
 ["2026-09-11", "br-se1", "Virtual Machines", "workbox", 1.942542, "BRL"],
 ["2026-09-12", "br-se1", "Virtual Machines", "workbox", 0.043456, "BRL"],
 ["2026-09-13", "br-se1", "Virtual Machines", "workbox", 3.258463, "BRL"],
@@ -90,5 +90,6 @@
 ["2026-12-19", "br-se1", "Virtual Machines", "workbox", 6.520652, "BRL"],
 ["2026-12-20", "br-se1", "Virtual Machines", "workbox", 6.521408, "BRL"],
 ["2026-12-21", "br-se1", "Virtual Machines", "workbox", 6.210304, "BRL"],
-["2026-12-22", "br-se1", "Virtual Machines", "workbox", 6.520356, "BRL"]
+["2026-12-22", "br-se1", "Virtual Machines", "workbox", 11.177753, "BRL"],
+["2026-12-23", "br-se1", "Virtual Machines", "workbox", 5.588877, "BRL"]
 ]}
